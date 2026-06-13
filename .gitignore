@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 省赛之外的文件不上传
+# main_A.py
+# main_B.py
+# 波形图/
+# 测试/
+# 视觉/
+# V2.1.0及以上固件版本资料/ 下面的非省赛文件保持 untracked
